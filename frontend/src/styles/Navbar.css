@@ -1,0 +1,23 @@
+.navbar{
+    width:100%;
+    background:#1f2937;
+    color:white;
+    padding:18px 20px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    box-shadow:0 4px 12px rgba(0,0,0,.15);
+}
+
+.navbar h1{
+    font-size:32px;
+    font-weight:700;
+}
+
+@media(max-width:768px){
+
+.navbar h1{
+    font-size:24px;
+}
+
+}
